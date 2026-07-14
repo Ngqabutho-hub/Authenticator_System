@@ -36,5 +36,3 @@ def sign_up():
         password = input("Password: ")
 
 main()
-
-
